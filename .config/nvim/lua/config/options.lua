@@ -1,3 +1,4 @@
+require("config.remote_clipboard").setup()
 ---@diagnostic disable: undefined-global
 
 -- Options are automatically loaded before lazy.nvim startup
