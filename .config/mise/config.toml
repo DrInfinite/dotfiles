@@ -1,5 +1,5 @@
 [tools]
+gh = "latest"
 go = "latest"
 node = "lts"
 python = "latest"
-rust = "1"
