@@ -1,11 +1,2 @@
-# Changes require a restart to take effect.
-
-# Ensure Omarchy bins are in the path
-export OMARCHY_PATH=$HOME/.local/share/omarchy
-export PATH=$OMARCHY_PATH/bin:$PATH:$HOME/.local/bin
-
-# Set default terminal and editor
-source ~/.config/uwsm/default
-
-# Activate mise if present on the system
-omarchy-cmd-present mise && eval "$(mise activate zsh)"
+export OMARCHY_PATH=/home/drinfinite/.local/share/omarchy
+export PATH=/home/drinfinite/.local/share/omarchy/bin/:/home/drinfinite/.local/share/omarchy/bin:/home/drinfinite/.local/share/mise/installs/gh/latest/gh_2.97.0_linux_amd64/bin:/home/drinfinite/.local/share/mise/installs/go/1.26.6/bin:/home/drinfinite/.local/share/mise/installs/node/lts/bin:/home/drinfinite/.local/share/mise/installs/python/latest/bin:/home/drinfinite/.local/share/mise/installs/opencode/latest:/home/drinfinite/.local/share/omarchy/bin:/home/drinfinite/.local/share/mise/shims:/home/drinfinite/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/home/drinfinite/.local/share/mise/shims:/home/drinfinite/.local/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/drinfinite/.local/bin
