@@ -11,8 +11,12 @@ esac
 # export ZELLIJ_AUTO_EXIT=true
 
 # man pages
-export MANPAGER='nvim +Man! "+set number relativenumber"'
-export MANWIDTH=80
+if command -v nvim >/dev/null 2>&1; then
+  export EDITOR='nvim'
+  export SUDOEDITOR="$EDITOR"
+  # export MANPAGER='nvim +Man! "+set number relativenumber"'
+  # export MANWIDTH=80
+fi
 
 # cargo
 # . "$HOME/.cargo/env"

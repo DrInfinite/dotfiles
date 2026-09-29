@@ -53,20 +53,21 @@ open() (
 )
 
 # Tools
-alias cat='bat'
+alias cat='batcat'
+alias bat='batcat'
 alias ff='fastfetch'
 alias lzg='lazygit'
 alias lzd='lazydocker'
-alias man='wikiman'
+# alias man='wikiman'
 n() { if [ "$#" -eq 0 ]; then nvim .; else nvim "$@"; fi; }
 alias t='tmux'
 alias vim='nvim'
 
 # Git
-alias g='git'
-alias gcm='git commit -m'
-alias gcam='git commit -a -m'
-alias gcad='git commit -a --amend'
+# alias g='git'
+# alias gcm='git commit -m'
+# alias gcam='git commit -a -m'
+# alias gcad='git commit -a --amend'
 
 # Custom
 alias setup_font="~/shell/scripts/setup/setup_font.sh"
@@ -74,14 +75,3 @@ alias setup_arch="~/shell/scripts/setup/setup_arch.sh"
 alias setup_firmware="~/shell/scripts/setup/setup_firmware.sh"
 alias setup_emacs="~/shell/scripts/setup/programs/setup_emacs.sh"
 alias doom="~/.config/emacs/bin/doom"
-
-# Suffix Aliases
-alias -s md=cat
-alias -s json=cat
-alias -s toml=cat
-alias -s js='$EDITOR'
-alias -s cjs='$EDITOR'
-alias -s mjs='$EDITOR'
-alias -s ts='$EDITOR'
-alias -s go='$EDITOR'
-alias -s rs='$EDITOR'
