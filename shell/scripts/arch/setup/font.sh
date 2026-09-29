@@ -22,7 +22,7 @@ fi
 
 # Run the install script
 cd "$TARGET_DIR" || exit
-zsh "./util/install_linux.sh"
+bash "./util/install_linux.sh"
 cd - || exit
 
 # Check if the script ran successfully

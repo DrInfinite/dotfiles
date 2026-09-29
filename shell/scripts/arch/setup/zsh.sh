@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 # Install zsh if not installed
 if ! command -v zsh &>/dev/null; then
