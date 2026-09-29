@@ -7,4 +7,3 @@ source "$HOME"/shell/zsh/init.sh
 source "$HOME"/shell/zsh/keybinds.sh
 source "$HOME"/shell/zsh/options.sh
 source "$HOME"/shell/zsh/plugins.sh
-source "$HOME"/shell/zsh/shell.sh
