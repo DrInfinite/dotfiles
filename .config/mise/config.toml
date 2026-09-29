@@ -1,6 +1,30 @@
 [tools]
 gh = "latest"
+# programming languages
 go = "latest"
 node = "lts"
 python = "latest"
-opencode = "latest"
+zig = "latest"
+# dev tools
+hugo = "latest"
+# CLI applications 
+bat = "latest"
+eza = "latest"
+fd = "latest"
+lazydocker = "latest"
+lazygit = "latest"
+ripgrep = "latest"
+starship = "latest"
+zoxide = "latest"
+tmux = "latest"
+minikube = "latest"
+cmake = "latest"
+docker-cli = "latest"
+make = "latest"
+
+[shell_alias]
+g = 'git'
+gcm = 'git commit -m'
+gcam = 'git commit -a -m'
+gcad = 'git commit -a --amend'
+kubectl = 'minikube kubectl --'
