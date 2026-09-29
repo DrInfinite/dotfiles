@@ -30,9 +30,6 @@ symbol = "bun "
 [c]
 symbol = "C "
 
-[cpp]
-symbol = "C++ "
-
 [cobol]
 symbol = "cobol "
 
