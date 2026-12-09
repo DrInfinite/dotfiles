@@ -1,5 +1,5 @@
 return {
-  { "LazyVim/LazyVim", opts = { colorscheme = "catppuccin-mocha" } },
+  { "LazyVim/LazyVim", opts = { colorscheme = "catppuccin-latte" } },
   {
     "catppuccin/nvim",
     lazy = false,

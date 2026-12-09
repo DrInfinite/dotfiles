@@ -20,4 +20,3 @@ vim.g.lazyvim_rust_diagnostics = "rust-analyzer"
 
 -- set system clipboard
 vim.cmd([[set clipboard+=unnamedplus]])
-vim.cmd.colorscheme("default")
