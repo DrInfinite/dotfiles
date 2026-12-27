@@ -1,12 +1,12 @@
 [tools]
-gh = "latest"
+# gh = "latest"
 # programming languages
 go = "latest"
 node = "lts"
 python = "latest"
-zig = "latest"
+# zig = "latest"
 # dev tools
-hugo = "latest"
+# hugo = "latest"
 # CLI applications 
 bat = "latest"
 eza = "latest"
@@ -15,6 +15,7 @@ lazydocker = "latest"
 lazygit = "latest"
 ripgrep = "latest"
 starship = "latest"
+neovim = "latest"
 zoxide = "latest"
 tmux = "latest"
 minikube = "latest"
